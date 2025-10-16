@@ -1,0 +1,11 @@
+(Na hora de enviar a atividade não apareceu o campo texto, então reunimos as informações aqui)
+
+Implementadores do projeto: Pedro Antonio Milhomem de Lavor e Jose Vanildo da Rocha Ramos Junior 
+
+Tema escolhido: Biblioteca
+
+Melhorias implementadas: Adição de um campo para pesquisas e um componente para melhor detalhar o item cadastrado, nesse caso um campo para cadastro de sinopse dos livros. Além da implementação de um footer com os nomes dos participantes do projeto na interface.
+
+
+IDE utilizada: IntelliJ IDEA 2024.2.3 Ultimate 
+
